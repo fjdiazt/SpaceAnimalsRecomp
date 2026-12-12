@@ -1,5 +1,25 @@
 # SpaceAnimalsRecomp — StarFox Remake [recompiled]
 
+## Fork changelog
+
+Changes in [fjdiazt/SpaceAnimalsRecomp](https://github.com/fjdiazt/SpaceAnimalsRecomp) beyond [upstream](https://github.com/SerenityG4K/SpaceAnimalsRecomp).
+
+### 2026-12-12
+
+- **DLSS 5 on Windows** · Select the experimental model in the launcher or in-game Graphics, then restart. Toggle DLSS during play and adjust neural rendering strength from 0–200% in a compact menu. [Runtime setup](#experimental-dlss-5-on-windows) · [PR #102](https://github.com/SerenityG4K/SpaceAnimalsRecomp/pull/102)
+- **Eclipse Debug** · Unlocks the game's built-in debug menu on v2.0.0. Jump to missions from the main menu or try God Mode and Infinite Lives during play. **Back up your save first.** Debug commands can change it. [PR #101](https://github.com/SerenityG4K/SpaceAnimalsRecomp/pull/101)
+
+### Corneria intro · DLSS off vs. DLSS 5
+
+Both runs rendered at **2560 × 1440** on an RTX 4090. The left column uses the game's native anti-aliasing. The right uses DLAA with DLSS 5 neural rendering at 100% strength (community FP16 runtime). Timing varies slightly between runs. Select any image for the full-resolution PNG.
+
+| DLSS off | DLSS 5 |
+|:---:|:---:|
+| [![Fox in the cockpit with DLSS off](docs/screenshots/corneria-cockpit-off.png)](docs/screenshots/corneria-cockpit-off.png) | [![Fox in the cockpit with DLSS 5](docs/screenshots/corneria-cockpit-dlss5.png)](docs/screenshots/corneria-cockpit-dlss5.png) |
+| [![Arwings over Corneria with DLSS off](docs/screenshots/corneria-formation-off.png)](docs/screenshots/corneria-formation-off.png) | [![Arwings over Corneria with DLSS 5](docs/screenshots/corneria-formation-dlss5.png)](docs/screenshots/corneria-formation-dlss5.png) |
+
+---
+
 > [!IMPORTANT]
 > **This project is made almost entirely with AI.** Nearly all of the code, tooling, reverse engineering and documentation
 > here is written by an AI (Anthropic's Claude, through Claude Code), directed, tested and reviewed by a human,
